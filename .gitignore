@@ -1,0 +1,11 @@
+# 忽略数据库连接文件，避免泄露密码
+config/db.php
+
+# 忽略 PhpStorm 的配置
+.idea/
+
+# 忽略 Windows 的系统文件
+Thumbs.db
+
+# 忽略 session / 其他缓存
+*.log
